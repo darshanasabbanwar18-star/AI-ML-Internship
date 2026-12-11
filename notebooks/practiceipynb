@@ -1,6 +1,0 @@
-print("Hello! My Jupyter Notebook is working.")
-
-import pandas as pd
-import numpy as np
-
-print("Numpy and Pandas are ready to use!")
